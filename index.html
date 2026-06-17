@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Science Laboratory - Interactive Web-Based Science Experiments">
+    <title>AI Science Laboratory</title>
+    <!-- Modern Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span class="icon-lab">🧪</span>
+            <h2>AI Lab Portal</h2>
+        </div>
+        <nav class="nav-menu">
+            <!-- Initial Phase Simulations -->
+            <a href="simulations/welcome.html" class="nav-item active" data-target="welcome">Home / Dashboard</a>
+            <div style="padding: 10px 20px; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; margin-top: 10px;">Phase 1</div>
+            <a href="simulations/ph-scale/index.html" class="nav-item" data-target="ph-scale">Acid-Base pH</a>
+            <a href="simulations/pendulum/index.html" class="nav-item" data-target="pendulum">Pendulum Motion</a>
+            <a href="simulations/circuit/index.html" class="nav-item" data-target="circuit">Circuit Builder</a>
+            
+            <div style="padding: 10px 20px; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; margin-top: 10px;">Coming Soon</div>
+            <!-- Future Simulations Placeholder -->
+            <div class="nav-item" style="opacity: 0.5; cursor: default;">Chemical Reactions</div>
+            <div class="nav-item" style="opacity: 0.5; cursor: default;">Density & Buoyancy</div>
+            <div class="nav-item" style="opacity: 0.5; cursor: default;">Heat Transfer</div>
+            <div class="nav-item" style="opacity: 0.5; cursor: default;">Projectile Motion</div>
+            <div class="nav-item" style="opacity: 0.5; cursor: default;">Virtual Microscope</div>
+            <div class="nav-item" style="opacity: 0.5; cursor: default;">Plant Growth</div>
+            <div class="nav-item" style="opacity: 0.5; cursor: default;">Gas Laws</div>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <header class="topbar">
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+            <div class="sim-title" id="sim-title">Welcome to the Lab</div>
+            <div class="user-status">Guest User</div>
+        </header>
+
+        <!-- Dynamic Simulation Frame -->
+        <section class="sim-container">
+            <iframe id="sim-frame" src="simulations/welcome.html" title="Simulation Area"></iframe>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
